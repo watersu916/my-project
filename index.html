@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail | Watersu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f0f2f5;
+            --card-bg: rgba(255, 255, 255, 0.7);
+            --primary-accent: #4a90e2;
+            --text-main: #2d3436;
+            --shadow: 20px 20px 60px #d1d9e6, -20px -20px 60px #ffffff;
+            --inner-shadow: inset 6px 6px 12px #d1d9e6, inset -6px -6px 12px #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
+
+        .container { max-width: 800px; margin: 40px auto; padding: 20px; }
+
+        /* Project Header Card */
+        .project-header {
+            background: var(--card-bg);
+            backdrop-filter: blur(15px);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+            border: 1px solid rgba(255,255,255,0.4);
+        }
+
+        .back-link { text-decoration: none; color: var(--primary-accent); font-size: 0.9rem; margin-bottom: 20px; display: inline-block; }
+
+        h1 { font-size: 2rem; margin-bottom: 15px; }
+
+        /* Detail Section Card */
+        .detail-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        .tech-box { background: var(--bg-color); padding: 15px; border-radius: 15px; box-shadow: var(--inner-shadow); margin: 15px 0; }
+        h2 { font-size: 1.1rem; margin-bottom: 15px; color: var(--primary-accent); }
+        p { margin-bottom: 10px; font-size: 0.95rem; }
+
+        .image-placeholder {
+            width: 100%;
+            height: 250px;
+            background: #e0e5ec;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #b2bec3;
+            box-shadow: var(--inner-shadow);
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) { .container { margin: 20px auto; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="https://watersu9.github.io" class="back-link">← Back to Overview</a>
+
+        <div class="project-header">
+            <h1>AWS WAS Infrastructure Project</h1>
+            <p>AWS 기반의 고가용성 웹 애플리케이션 서버 아키텍처 설계 및 구축</p>
+        </div>
+
+        <div class="detail-card">
+            <h2>Architecture Highlights</h2>
+            <div class="image-placeholder">Infrastructure Diagram (3D Concept)</div>
+            <div class="tech-box">
+                <p><strong>VPC & Subnet</strong>: 퍼블릭/프라이빗 서브넷 분리를 통한 보안 강화</p>
+                <p><strong>EC2 & ALB</strong>: 로드 밸런싱을 통한 트래픽 분산 및 고가용성 확보</p>
+                <p><strong>RDS (Oracle)</strong>: 데이터 안정성을 위한 관리형 데이터베이스 연동</p>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h2>Key Achievements</h2>
+            <p>• Ansible을 활용한 서버 설정 자동화로 수동 설정 시간 70% 단축</p>
+            <p>• CloudWatch 모니터링 시스템 구축을 통한 실시간 리소스 감시</p>
+            <p>• Vagrant 기반의 로컬 테스트 환경과 AWS 운영 환경의 일치화</p>
+        </div>
+    </div>
+</body>
+</html>
